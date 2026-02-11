@@ -1,0 +1,8 @@
+#index;word;file_count;file_name;word_count;#
+#2;c.pdf;2;file1.txt;1;file2.txt;1;#
+#7;Hi;2;file1.txt;1;file2.txt;1;#
+#8;im;1;file1.txt;1;#
+#8;i;1;file2.txt;1;#
+#17;received;1;file2.txt;1;#
+#18;shirisha;1;file1.txt;1;#
+#18;sending;1;file1.txt;1;#
