@@ -42,24 +42,24 @@ This project supports:
 ---
 
 ## Images
-Database Creation
+### Database Creation
 ![Database Creation](images/database_creation.png)
 
-Display Database
+### Display Database
 ![Display Database](images/display_database.png)
 
-Search Operation
+### Search Operation
 ![Search](images/search.png)
 
-Update Database
+### Update Database
 ![Update Database 1](images/update1.png)
 ![Update Database 2](images/update2.png)
 
-Save Database
+### Save Database
 ![Save Database 1](images/save1.png)
 ![Save Database 2](images/save2.png)
 
-Validations
+### Validations
 ![Validation 1](images/validation1.png)
 ![Validation 2](images/validation2.png)
 ![Validation 3](images/validation3.png)
